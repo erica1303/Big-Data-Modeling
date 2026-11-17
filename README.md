@@ -7,6 +7,9 @@ This repository focuses on applying Python-based big data modeling techniques to
 * **Data Partitioning:** Segmenting large-scale datasets to optimize processing performance and resource management.
 * **MapReduce Workflows:** Executing Map and Reduce operations using custom, pre-determined keys to efficiently clean and filter raw data.
 * **Predictive Analytics *(In Progress)*:** Applying statistical and machine learning models to the processed target ($Y$) dataset for predictive analysis.
+* **RDDs:
+* **Funtional API
+* **SQL
 
 ## Tech Stack
 * **Language:** Python, PySpark, SQL
